@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:10:07.828Z",
+ "generated": "2026-12-20T10:15:03.109Z",
  "window": {
   "days": 365,
   "deposit": 10000,
@@ -12,27 +12,28 @@
  },
  "gas": {
   "perTx": {
-   "ethereum": 0.0429,
-   "base": 0.0031,
+   "ethereum": 0.0466,
+   "base": 0.0033,
    "arbitrum": 0.0078,
    "optimism": 0,
    "polygon": 0.0049,
-   "avalanche": 0.0138
+   "avalanche": 0.0126
   },
   "gasUnits": 250000,
-  "measuredAt": "2026-12-19T10:10:07.828Z"
+  "measuredAt": "2026-12-20T10:15:03.109Z"
  },
  "summary": {
-  "tested": 47,
-  "beatHolding": 31,
+  "tested": 41,
+  "beatHolding": 25,
   "lostToHolding": 16,
-  "examined": 141,
-  "skipped": 94,
+  "examined": 125,
+  "skipped": 84,
   "skipReasons": {
-   "only N days of usable history": 6,
    "vN pair had only N usable days of N rows": 1,
-   "no fee record": 82,
-   "position would be N% of this pool's liquidity": 5
+   "no fee record": 74,
+   "only N days of usable history": 5,
+   "position would be N% of this pool's liquidity": 3,
+   "vN endpoint said: chain_unsupported": 1
   }
  },
  "pools": [
@@ -43,7 +44,7 @@
    "version": "v3",
    "pair": "ENA/WETH",
    "feeTier": 0.3,
-   "tvl": 1635671,
+   "tvl": 1649775,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -53,163 +54,31 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 47.64,
-     "feesUSD": 2755,
+     "vsHold": 39.29,
+     "feesUSD": 2466,
      "inRangePct": 19,
-     "share": 0.024121136708944536
+     "share": 0.025457413751937236
     },
     "25": {
-     "vsHold": 71.98,
-     "feesUSD": 4006,
-     "inRangePct": 52,
-     "share": 0.013362989869977892
+     "vsHold": 72.03,
+     "feesUSD": 4121,
+     "inRangePct": 53,
+     "share": 0.014355646769432889
     },
     "50": {
-     "vsHold": 52.15,
-     "feesUSD": 2875,
+     "vsHold": 51.79,
+     "feesUSD": 2911,
      "inRangePct": 100,
-     "share": 0.014715341519099027
+     "share": 0.014728209200347044
     }
    },
    "quarters": [
     false,
     true,
-    false,
-    true
-   ],
-   "quartersWon": 2,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
-   "address": "0xbc7ce7b6b5437d7d715fbb1cc7b4ec12399c5516",
-   "dex": "uniswap_v2",
-   "version": "v2",
-   "pair": "Yee/WETH",
-   "feeTier": 0.3,
-   "tvl": 426378,
-   "stable": false,
-   "oneStable": false,
-   "tokens": [
-    "YEE",
-    "WETH"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": 59.14,
-     "feesUSD": 2860,
-     "inRangePct": 100,
-     "share": 0.021104873704168407
-    },
-    "25": {
-     "vsHold": 59.14,
-     "feesUSD": 2860,
-     "inRangePct": 100,
-     "share": 0.021104873704168407
-    },
-    "50": {
-     "vsHold": 59.14,
-     "feesUSD": 2860,
-     "inRangePct": 100,
-     "share": 0.021104873704168407
-    }
-   },
-   "quarters": [
-    true,
-    true,
-    false,
-    false
-   ],
-   "quartersWon": 2,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
-   "address": "0x859f7092f56c43bb48bb46de7119d9c799716cdf",
-   "dex": "uniswap_v2",
-   "version": "v2",
-   "pair": "XCN/WETH",
-   "feeTier": 0.3,
-   "tvl": 472951,
-   "stable": false,
-   "oneStable": false,
-   "tokens": [
-    "XCN",
-    "WETH"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": 30.45,
-     "feesUSD": 1646,
-     "inRangePct": 100,
-     "share": 0.011047525409005806
-    },
-    "25": {
-     "vsHold": 30.45,
-     "feesUSD": 1646,
-     "inRangePct": 100,
-     "share": 0.011047525409005806
-    },
-    "50": {
-     "vsHold": 30.45,
-     "feesUSD": 1646,
-     "inRangePct": 100,
-     "share": 0.011047525409005806
-    }
-   },
-   "quarters": [
-    true,
-    true,
     true,
     true
    ],
-   "quartersWon": 4,
-   "quartersRated": 4
-  },
-  {
-   "chain": "polygon",
-   "address": "0x2aceda63b5e958c45bd27d916ba701bc1dc08f7a",
-   "dex": "uniswap_v3_polygon_pos",
-   "version": "v3",
-   "pair": "WETH/AAVE",
-   "feeTier": 0.3,
-   "tvl": 326591,
-   "stable": false,
-   "oneStable": false,
-   "tokens": [
-    "WETH",
-    "AAVE"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": 27.64,
-     "feesUSD": 1465,
-     "inRangePct": 31,
-     "share": 0.042772321185837577
-    },
-    "25": {
-     "vsHold": 23.7,
-     "feesUSD": 1256,
-     "inRangePct": 71,
-     "share": 0.018361740527031795
-    },
-    "50": {
-     "vsHold": 15.14,
-     "feesUSD": 803,
-     "inRangePct": 93,
-     "share": 0.010136678982269675
-    }
-   },
-   "quarters": [
-    true,
-    true,
-    true,
-    true
-   ],
-   "quartersWon": 4,
+   "quartersWon": 3,
    "quartersRated": 4
   },
   {
@@ -219,7 +88,7 @@
    "version": "v2",
    "pair": "WETH/SPX",
    "feeTier": 0.3,
-   "tvl": 7433082,
+   "tvl": 7368226,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -229,31 +98,31 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 17.95,
+     "vsHold": 17.94,
      "feesUSD": 937,
      "inRangePct": 100,
-     "share": 0.001024906468103016
+     "share": 0.00102652770401806
     },
     "25": {
-     "vsHold": 17.95,
+     "vsHold": 17.94,
      "feesUSD": 937,
      "inRangePct": 100,
-     "share": 0.001024906468103016
+     "share": 0.00102652770401806
     },
     "50": {
-     "vsHold": 17.95,
+     "vsHold": 17.94,
      "feesUSD": 937,
      "inRangePct": 100,
-     "share": 0.001024906468103016
+     "share": 0.00102652770401806
     }
    },
    "quarters": [
     true,
-    false,
+    true,
     true,
     true
    ],
-   "quartersWon": 3,
+   "quartersWon": 4,
    "quartersRated": 4
   },
   {
@@ -263,7 +132,7 @@
    "version": "v3",
    "pair": "LINK/WETH",
    "feeTier": 0.05,
-   "tvl": 440063,
+   "tvl": 433104,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -273,110 +142,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 8.46,
-     "feesUSD": 893,
-     "inRangePct": 64,
-     "share": 0.028208146938354578
+     "vsHold": 5.56,
+     "feesUSD": 759,
+     "inRangePct": 55,
+     "share": 0.027828649049497695
     },
     "25": {
-     "vsHold": 15.53,
-     "feesUSD": 1112,
-     "inRangePct": 96,
-     "share": 0.012703591981073356
+     "vsHold": 14.18,
+     "feesUSD": 1059,
+     "inRangePct": 92,
+     "share": 0.012607894930077048
     },
     "50": {
-     "vsHold": 8.41,
-     "feesUSD": 589,
+     "vsHold": 8.09,
+     "feesUSD": 582,
      "inRangePct": 100,
-     "share": 0.006548226372071017
-    }
-   },
-   "quarters": [
-    true,
-    true,
-    true,
-    true
-   ],
-   "quartersWon": 4,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
-   "address": "0x25647e01bd0967c1b9599fa3521939871d1d0888",
-   "dex": "uniswap_v2",
-   "version": "v2",
-   "pair": "WETH/SUPER",
-   "feeTier": 0.3,
-   "tvl": 1967878,
-   "stable": false,
-   "oneStable": false,
-   "tokens": [
-    "WETH",
-    "SUPER"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": 15.46,
-     "feesUSD": 761,
-     "inRangePct": 100,
-     "share": 0.003930240556090244
-    },
-    "25": {
-     "vsHold": 15.46,
-     "feesUSD": 761,
-     "inRangePct": 100,
-     "share": 0.003930240556090244
-    },
-    "50": {
-     "vsHold": 15.46,
-     "feesUSD": 761,
-     "inRangePct": 100,
-     "share": 0.003930240556090244
-    }
-   },
-   "quarters": [
-    true,
-    true,
-    true,
-    true
-   ],
-   "quartersWon": 4,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
-   "address": "0xc555d55279023e732ccd32d812114caf5838fd46",
-   "dex": "uniswap_v2",
-   "version": "v2",
-   "pair": "Neiro/WETH",
-   "feeTier": 0.3,
-   "tvl": 1906494,
-   "stable": false,
-   "oneStable": false,
-   "tokens": [
-    "NEIRO",
-    "WETH"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": 14.28,
-     "feesUSD": 709,
-     "inRangePct": 100,
-     "share": 0.0034649989191818486
-    },
-    "25": {
-     "vsHold": 14.28,
-     "feesUSD": 709,
-     "inRangePct": 100,
-     "share": 0.0034649989191818486
-    },
-    "50": {
-     "vsHold": 14.28,
-     "feesUSD": 709,
-     "inRangePct": 100,
-     "share": 0.0034649989191818486
+     "share": 0.006545902943315273
     }
    },
    "quarters": [
@@ -395,7 +176,7 @@
    "version": "v2",
    "pair": "Mog/WETH",
    "feeTier": 0.3,
-   "tvl": 3262080,
+   "tvl": 3130529,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -405,66 +186,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 12.11,
+     "vsHold": 11.88,
      "feesUSD": 676,
      "inRangePct": 100,
-     "share": 0.001905565695302338
+     "share": 0.0019109735902081346
     },
     "25": {
-     "vsHold": 12.11,
+     "vsHold": 11.88,
      "feesUSD": 676,
      "inRangePct": 100,
-     "share": 0.001905565695302338
+     "share": 0.0019109735902081346
     },
     "50": {
-     "vsHold": 12.11,
+     "vsHold": 11.88,
      "feesUSD": 676,
      "inRangePct": 100,
-     "share": 0.001905565695302338
-    }
-   },
-   "quarters": [
-    true,
-    true,
-    false,
-    true
-   ],
-   "quartersWon": 3,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
-   "address": "0xc7e6b676bfc73ae40bcc4577f22aab1682c691c6",
-   "dex": "uniswap_v2",
-   "version": "v2",
-   "pair": "TOKEN/WETH",
-   "feeTier": 0.3,
-   "tvl": 585417,
-   "stable": false,
-   "oneStable": false,
-   "tokens": [
-    "TOKEN",
-    "WETH"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": 10.87,
-     "feesUSD": 551,
-     "inRangePct": 100,
-     "share": 0.009817787521653128
-    },
-    "25": {
-     "vsHold": 10.87,
-     "feesUSD": 551,
-     "inRangePct": 100,
-     "share": 0.009817787521653128
-    },
-    "50": {
-     "vsHold": 10.87,
-     "feesUSD": 551,
-     "inRangePct": 100,
-     "share": 0.009817787521653128
+     "share": 0.0019109735902081346
     }
    },
    "quarters": [
@@ -483,7 +220,7 @@
    "version": "v2",
    "pair": "WOO/WETH",
    "feeTier": 0.3,
-   "tvl": 522903,
+   "tvl": 437925,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -493,66 +230,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 10.56,
-     "feesUSD": 530,
+     "vsHold": 10.64,
+     "feesUSD": 554,
      "inRangePct": 100,
-     "share": 0.01562962460923088
+     "share": 0.015672893467409677
     },
     "25": {
-     "vsHold": 10.56,
-     "feesUSD": 530,
+     "vsHold": 10.64,
+     "feesUSD": 554,
      "inRangePct": 100,
-     "share": 0.01562962460923088
+     "share": 0.015672893467409677
     },
     "50": {
-     "vsHold": 10.56,
-     "feesUSD": 530,
+     "vsHold": 10.64,
+     "feesUSD": 554,
      "inRangePct": 100,
-     "share": 0.01562962460923088
-    }
-   },
-   "quarters": [
-    true,
-    true,
-    false,
-    false
-   ],
-   "quartersWon": 2,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
-   "address": "0x69c7bd26512f52bf6f76fab834140d13dda673ca",
-   "dex": "uniswap_v2",
-   "version": "v2",
-   "pair": "NPC/WETH",
-   "feeTier": 0.3,
-   "tvl": 2750765,
-   "stable": false,
-   "oneStable": false,
-   "tokens": [
-    "NPC",
-    "WETH"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": 9.06,
-     "feesUSD": 998,
-     "inRangePct": 100,
-     "share": 0.003502323030837284
-    },
-    "25": {
-     "vsHold": 9.06,
-     "feesUSD": 998,
-     "inRangePct": 100,
-     "share": 0.003502323030837284
-    },
-    "50": {
-     "vsHold": 9.06,
-     "feesUSD": 998,
-     "inRangePct": 100,
-     "share": 0.003502323030837284
+     "share": 0.015672893467409677
     }
    },
    "quarters": [
@@ -562,6 +255,50 @@
     true
    ],
    "quartersWon": 3,
+   "quartersRated": 4
+  },
+  {
+   "chain": "ethereum",
+   "address": "0x43de4318b6eb91a7cf37975dbb574396a7b5b5c6",
+   "dex": "uniswap_v2",
+   "version": "v2",
+   "pair": "BANANA/WETH",
+   "feeTier": 0.3,
+   "tvl": 1960779,
+   "stable": false,
+   "oneStable": false,
+   "tokens": [
+    "BANANA",
+    "WETH"
+   ],
+   "days": 365,
+   "bands": {
+    "10": {
+     "vsHold": 9.71,
+     "feesUSD": 486,
+     "inRangePct": 100,
+     "share": 0.0036137404574657643
+    },
+    "25": {
+     "vsHold": 9.71,
+     "feesUSD": 486,
+     "inRangePct": 100,
+     "share": 0.0036137404574657643
+    },
+    "50": {
+     "vsHold": 9.71,
+     "feesUSD": 486,
+     "inRangePct": 100,
+     "share": 0.0036137404574657643
+    }
+   },
+   "quarters": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "quartersWon": 4,
    "quartersRated": 4
   },
   {
@@ -571,7 +308,7 @@
    "version": "v3",
    "pair": "WBTC/WETH",
    "feeTier": 0.05,
-   "tvl": 811897,
+   "tvl": 802928,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -581,22 +318,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 8.73,
-     "feesUSD": 464,
-     "inRangePct": 34,
-     "share": 0.01401408380030125
+     "vsHold": 8.32,
+     "feesUSD": 438,
+     "inRangePct": 31,
+     "share": 0.01422598239842764
     },
     "25": {
-     "vsHold": 9.02,
-     "feesUSD": 478,
-     "inRangePct": 94,
-     "share": 0.005548976126652524
+     "vsHold": 8.96,
+     "feesUSD": 468,
+     "inRangePct": 93,
+     "share": 0.005539249912163098
     },
     "50": {
-     "vsHold": 4.78,
-     "feesUSD": 253,
+     "vsHold": 4.77,
+     "feesUSD": 249,
      "inRangePct": 100,
-     "share": 0.0027892302810679356
+     "share": 0.0027807304515129077
     }
    },
    "quarters": [
@@ -610,37 +347,37 @@
   },
   {
    "chain": "ethereum",
-   "address": "0xd3d2e2692501a5c9ca623199d38826e513033a17",
+   "address": "0x69c7bd26512f52bf6f76fab834140d13dda673ca",
    "dex": "uniswap_v2",
    "version": "v2",
-   "pair": "UNI/WETH",
+   "pair": "NPC/WETH",
    "feeTier": 0.3,
-   "tvl": 2246689,
+   "tvl": 2686670,
    "stable": false,
    "oneStable": false,
    "tokens": [
-    "UNI",
+    "NPC",
     "WETH"
    ],
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 7.94,
-     "feesUSD": 560,
+     "vsHold": 8.86,
+     "feesUSD": 999,
      "inRangePct": 100,
-     "share": 0.003672024579763678
+     "share": 0.0035049405262496075
     },
     "25": {
-     "vsHold": 7.94,
-     "feesUSD": 560,
+     "vsHold": 8.86,
+     "feesUSD": 999,
      "inRangePct": 100,
-     "share": 0.003672024579763678
+     "share": 0.0035049405262496075
     },
     "50": {
-     "vsHold": 7.94,
-     "feesUSD": 560,
+     "vsHold": 8.86,
+     "feesUSD": 999,
      "inRangePct": 100,
-     "share": 0.003672024579763678
+     "share": 0.0035049405262496075
     }
    },
    "quarters": [
@@ -659,7 +396,7 @@
    "version": "v3",
    "pair": "WETH/cbBTC",
    "feeTier": 0.05,
-   "tvl": 22580375,
+   "tvl": 22248103,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -669,22 +406,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 7.64,
-     "feesUSD": 405,
-     "inRangePct": 38,
-     "share": 0.0012118410967863285
+     "vsHold": 7.26,
+     "feesUSD": 383,
+     "inRangePct": 36,
+     "share": 0.0011911778984457248
     },
     "25": {
-     "vsHold": 7.8,
-     "feesUSD": 413,
+     "vsHold": 7.78,
+     "feesUSD": 408,
      "inRangePct": 100,
-     "share": 0.0004399985691312697
+     "share": 0.00043460070842487453
     },
     "50": {
-     "vsHold": 3.92,
-     "feesUSD": 208,
+     "vsHold": 3.91,
+     "feesUSD": 205,
      "inRangePct": 100,
-     "share": 0.00022134404963547544
+     "share": 0.000218627627657479
     }
    },
    "quarters": [
@@ -698,12 +435,56 @@
   },
   {
    "chain": "ethereum",
+   "address": "0xd3d2e2692501a5c9ca623199d38826e513033a17",
+   "dex": "uniswap_v2",
+   "version": "v2",
+   "pair": "UNI/WETH",
+   "feeTier": 0.3,
+   "tvl": 2244924,
+   "stable": false,
+   "oneStable": false,
+   "tokens": [
+    "UNI",
+    "WETH"
+   ],
+   "days": 365,
+   "bands": {
+    "10": {
+     "vsHold": 7.39,
+     "feesUSD": 556,
+     "inRangePct": 100,
+     "share": 0.0036772490175101323
+    },
+    "25": {
+     "vsHold": 7.39,
+     "feesUSD": 556,
+     "inRangePct": 100,
+     "share": 0.0036772490175101323
+    },
+    "50": {
+     "vsHold": 7.39,
+     "feesUSD": 556,
+     "inRangePct": 100,
+     "share": 0.0036772490175101323
+    }
+   },
+   "quarters": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "quartersWon": 3,
+   "quartersRated": 4
+  },
+  {
+   "chain": "ethereum",
    "address": "0x4585fe77225b41b697c938b018e2ac67ac5a20c0",
    "dex": "uniswap_v3",
    "version": "v3",
    "pair": "WBTC/WETH",
    "feeTier": 0.05,
-   "tvl": 25275723,
+   "tvl": 26553912,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -713,22 +494,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 6.42,
-     "feesUSD": 342,
-     "inRangePct": 34,
-     "share": 0.00044775336721781216
+     "vsHold": 6.04,
+     "feesUSD": 320,
+     "inRangePct": 32,
+     "share": 0.00044488075961725683
     },
     "25": {
-     "vsHold": 6.59,
-     "feesUSD": 350,
-     "inRangePct": 94,
-     "share": 0.0001505922592688525
+     "vsHold": 6.53,
+     "feesUSD": 343,
+     "inRangePct": 93,
+     "share": 0.00015011309343426047
     },
     "50": {
-     "vsHold": 3.52,
-     "feesUSD": 186,
+     "vsHold": 3.5,
+     "feesUSD": 184,
      "inRangePct": 100,
-     "share": 0.00007430339395197065
+     "share": 0.00007382660352086196
     }
    },
    "quarters": [
@@ -747,7 +528,7 @@
    "version": "v3",
    "pair": "WMATIC/USDT",
    "feeTier": 0.05,
-   "tvl": 1002729,
+   "tvl": 982464,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -757,22 +538,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 5.56,
-     "feesUSD": 2639,
-     "inRangePct": 22,
-     "share": 0.024769451017317663
+     "vsHold": 9.88,
+     "feesUSD": 2966,
+     "inRangePct": 27,
+     "share": 0.023005532213013713
     },
     "25": {
-     "vsHold": 5.72,
-     "feesUSD": 2497,
-     "inRangePct": 67,
-     "share": 0.008473447938014599
+     "vsHold": 5.85,
+     "feesUSD": 2493,
+     "inRangePct": 69,
+     "share": 0.008256666533395842
     },
     "50": {
-     "vsHold": 4.28,
-     "feesUSD": 1753,
-     "inRangePct": 100,
-     "share": 0.004264052289588685
+     "vsHold": 4.31,
+     "feesUSD": 1739,
+     "inRangePct": 99,
+     "share": 0.004294097280845325
     }
    },
    "quarters": [
@@ -785,13 +566,57 @@
    "quartersRated": 4
   },
   {
+   "chain": "ethereum",
+   "address": "0xcbe856765eeec3fdc505ddebf9dc612da995e593",
+   "dex": "uniswap_v2",
+   "version": "v2",
+   "pair": "LADYS/WETH",
+   "feeTier": 0.3,
+   "tvl": 484841,
+   "stable": false,
+   "oneStable": false,
+   "tokens": [
+    "LADYS",
+    "WETH"
+   ],
+   "days": 365,
+   "bands": {
+    "10": {
+     "vsHold": 4.71,
+     "feesUSD": 280,
+     "inRangePct": 100,
+     "share": 0.012736940731389356
+    },
+    "25": {
+     "vsHold": 4.71,
+     "feesUSD": 280,
+     "inRangePct": 100,
+     "share": 0.012736940731389356
+    },
+    "50": {
+     "vsHold": 4.71,
+     "feesUSD": 280,
+     "inRangePct": 100,
+     "share": 0.012736940731389356
+    }
+   },
+   "quarters": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "quartersWon": 2,
+   "quartersRated": 4
+  },
+  {
    "chain": "polygon",
    "address": "0x3dc10d7bfb94eeb009203e84a653e5764f71771d",
    "dex": "uniswap_v3_polygon_pos",
    "version": "v3",
    "pair": "LINK/WETH",
    "feeTier": 0.05,
-   "tvl": 434721,
+   "tvl": 429582,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -801,22 +626,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 6.94,
-     "feesUSD": 809,
-     "inRangePct": 64,
-     "share": 0.03745053789222579
+     "vsHold": 4.6,
+     "feesUSD": 704,
+     "inRangePct": 55,
+     "share": 0.03929932346772465
     },
     "25": {
-     "vsHold": 5.52,
-     "feesUSD": 540,
-     "inRangePct": 96,
-     "share": 0.014316704539750542
+     "vsHold": 4.45,
+     "feesUSD": 505,
+     "inRangePct": 92,
+     "share": 0.014392021993474982
     },
     "50": {
-     "vsHold": 3.19,
-     "feesUSD": 293,
+     "vsHold": 2.9,
+     "feesUSD": 290,
      "inRangePct": 100,
-     "share": 0.00726075977681153
+     "share": 0.007238424109914487
     }
    },
    "quarters": [
@@ -830,56 +655,12 @@
   },
   {
    "chain": "ethereum",
-   "address": "0xcbe856765eeec3fdc505ddebf9dc612da995e593",
-   "dex": "uniswap_v2",
-   "version": "v2",
-   "pair": "LADYS/WETH",
-   "feeTier": 0.3,
-   "tvl": 506161,
-   "stable": false,
-   "oneStable": false,
-   "tokens": [
-    "LADYS",
-    "WETH"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": 4.85,
-     "feesUSD": 279,
-     "inRangePct": 100,
-     "share": 0.012704211975589628
-    },
-    "25": {
-     "vsHold": 4.85,
-     "feesUSD": 279,
-     "inRangePct": 100,
-     "share": 0.012704211975589628
-    },
-    "50": {
-     "vsHold": 4.85,
-     "feesUSD": 279,
-     "inRangePct": 100,
-     "share": 0.012704211975589628
-    }
-   },
-   "quarters": [
-    true,
-    true,
-    false,
-    true
-   ],
-   "quartersWon": 3,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
    "address": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
    "dex": "uniswap_v3",
    "version": "v3",
    "pair": "USDC/USDT",
    "feeTier": 0.01,
-   "tvl": 33116467,
+   "tvl": 33064835,
    "stable": true,
    "oneStable": false,
    "tokens": [
@@ -892,19 +673,19 @@
      "vsHold": 9.35,
      "feesUSD": 935,
      "inRangePct": 100,
-     "share": 0.000015558903433745673
+     "share": 0.000015563689995763227
     },
     "25": {
      "vsHold": 3.82,
      "feesUSD": 382,
      "inRangePct": 100,
-     "share": 0.000006360626731219153
+     "share": 0.000006362582512102608
     },
     "50": {
      "vsHold": 1.92,
      "feesUSD": 192,
      "inRangePct": 100,
-     "share": 0.0000031991699796513296
+     "share": 0.0000032001534934988537
     }
    },
    "quarters": [
@@ -918,56 +699,12 @@
   },
   {
    "chain": "ethereum",
-   "address": "0x9c4fe5ffd9a9fc5678cfbd93aa2d4fd684b67c4c",
-   "dex": "uniswap_v2",
-   "version": "v2",
-   "pair": "PAXG/WETH",
-   "feeTier": 0.3,
-   "tvl": 9375130,
-   "stable": false,
-   "oneStable": false,
-   "tokens": [
-    "PAXG",
-    "WETH"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": 3.62,
-     "feesUSD": 424,
-     "inRangePct": 100,
-     "share": 0.0006918481191210748
-    },
-    "25": {
-     "vsHold": 3.62,
-     "feesUSD": 424,
-     "inRangePct": 100,
-     "share": 0.0006918481191210748
-    },
-    "50": {
-     "vsHold": 3.62,
-     "feesUSD": 424,
-     "inRangePct": 100,
-     "share": 0.0006918481191210748
-    }
-   },
-   "quarters": [
-    false,
-    true,
-    false,
-    true
-   ],
-   "quartersWon": 2,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
    "address": "0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
    "dex": "uniswap_v2",
    "version": "v2",
    "pair": "WBTC/WETH",
    "feeTier": 0.3,
-   "tvl": 5313658,
+   "tvl": 5266444,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -977,22 +714,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 3.55,
+     "vsHold": 3.6,
      "feesUSD": 188,
      "inRangePct": 100,
-     "share": 0.001251471899510965
+     "share": 0.0012545119070552905
     },
     "25": {
-     "vsHold": 3.55,
+     "vsHold": 3.6,
      "feesUSD": 188,
      "inRangePct": 100,
-     "share": 0.001251471899510965
+     "share": 0.0012545119070552905
     },
     "50": {
-     "vsHold": 3.55,
+     "vsHold": 3.6,
      "feesUSD": 188,
      "inRangePct": 100,
-     "share": 0.001251471899510965
+     "share": 0.0012545119070552905
     }
    },
    "quarters": [
@@ -1006,37 +743,37 @@
   },
   {
    "chain": "ethereum",
-   "address": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+   "address": "0x9c4fe5ffd9a9fc5678cfbd93aa2d4fd684b67c4c",
    "dex": "uniswap_v2",
    "version": "v2",
-   "pair": "WETH/USDT",
+   "pair": "PAXG/WETH",
    "feeTier": 0.3,
-   "tvl": 11785849,
+   "tvl": 9314455,
    "stable": false,
-   "oneStable": true,
+   "oneStable": false,
    "tokens": [
-    "WETH",
-    "USDT"
+    "PAXG",
+    "WETH"
    ],
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 3.49,
-     "feesUSD": 643,
+     "vsHold": 3.52,
+     "feesUSD": 425,
      "inRangePct": 100,
-     "share": 0.0006809145942423497
+     "share": 0.0006932000919282531
     },
     "25": {
-     "vsHold": 3.49,
-     "feesUSD": 643,
+     "vsHold": 3.52,
+     "feesUSD": 425,
      "inRangePct": 100,
-     "share": 0.0006809145942423497
+     "share": 0.0006932000919282531
     },
     "50": {
-     "vsHold": 3.49,
-     "feesUSD": 643,
+     "vsHold": 3.52,
+     "feesUSD": 425,
      "inRangePct": 100,
-     "share": 0.0006809145942423497
+     "share": 0.0006932000919282531
     }
    },
    "quarters": [
@@ -1044,6 +781,50 @@
     true,
     false,
     false
+   ],
+   "quartersWon": 2,
+   "quartersRated": 4
+  },
+  {
+   "chain": "ethereum",
+   "address": "0xc2adda861f89bbb333c90c492cb837741916a225",
+   "dex": "uniswap_v2",
+   "version": "v2",
+   "pair": "MKR/WETH",
+   "feeTier": 0.3,
+   "tvl": 888352,
+   "stable": false,
+   "oneStable": false,
+   "tokens": [
+    "MKR",
+    "WETH"
+   ],
+   "days": 365,
+   "bands": {
+    "10": {
+     "vsHold": 3.39,
+     "feesUSD": 257,
+     "inRangePct": 100,
+     "share": 0.008073341239036452
+    },
+    "25": {
+     "vsHold": 3.39,
+     "feesUSD": 257,
+     "inRangePct": 100,
+     "share": 0.008073341239036452
+    },
+    "50": {
+     "vsHold": 3.39,
+     "feesUSD": 257,
+     "inRangePct": 100,
+     "share": 0.008073341239036452
+    }
+   },
+   "quarters": [
+    false,
+    true,
+    false,
+    true
    ],
    "quartersWon": 2,
    "quartersRated": 4
@@ -1055,7 +836,7 @@
    "version": "v2",
    "pair": "PEPE/WETH",
    "feeTier": 0.3,
-   "tvl": 24518430,
+   "tvl": 24029612,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -1065,66 +846,66 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 3.26,
+     "vsHold": 3.33,
      "feesUSD": 677,
      "inRangePct": 100,
-     "share": 0.00039355939458986803
+     "share": 0.00039383609620837005
     },
     "25": {
-     "vsHold": 3.26,
+     "vsHold": 3.33,
      "feesUSD": 677,
      "inRangePct": 100,
-     "share": 0.00039355939458986803
+     "share": 0.00039383609620837005
     },
     "50": {
-     "vsHold": 3.26,
+     "vsHold": 3.33,
      "feesUSD": 677,
      "inRangePct": 100,
-     "share": 0.00039355939458986803
+     "share": 0.00039383609620837005
     }
    },
    "quarters": [
     true,
     true,
     true,
-    false
+    true
    ],
-   "quartersWon": 3,
+   "quartersWon": 4,
    "quartersRated": 4
   },
   {
    "chain": "ethereum",
-   "address": "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+   "address": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
    "dex": "uniswap_v2",
    "version": "v2",
-   "pair": "USDC/WETH",
+   "pair": "WETH/USDT",
    "feeTier": 0.3,
-   "tvl": 16228839,
+   "tvl": 11714084,
    "stable": false,
    "oneStable": true,
    "tokens": [
-    "USDC",
-    "WETH"
+    "WETH",
+    "USDT"
    ],
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 3.09,
-     "feesUSD": 616,
+     "vsHold": 3.28,
+     "feesUSD": 643,
      "inRangePct": 100,
-     "share": 0.0005347067322628316
+     "share": 0.0006816856633369808
     },
     "25": {
-     "vsHold": 3.09,
-     "feesUSD": 616,
+     "vsHold": 3.28,
+     "feesUSD": 643,
      "inRangePct": 100,
-     "share": 0.0005347067322628316
+     "share": 0.0006816856633369808
     },
     "50": {
-     "vsHold": 3.09,
-     "feesUSD": 616,
+     "vsHold": 3.28,
+     "feesUSD": 643,
      "inRangePct": 100,
-     "share": 0.0005347067322628316
+     "share": 0.0006816856633369808
     }
    },
    "quarters": [
@@ -1138,46 +919,46 @@
   },
   {
    "chain": "ethereum",
-   "address": "0xca7c2771d248dcbe09eabe0ce57a62e18da178c0",
+   "address": "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
    "dex": "uniswap_v2",
    "version": "v2",
-   "pair": "WETH/FLOKI",
+   "pair": "USDC/WETH",
    "feeTier": 0.3,
-   "tvl": 4802218,
+   "tvl": 16137350,
    "stable": false,
-   "oneStable": false,
+   "oneStable": true,
    "tokens": [
-    "WETH",
-    "FLOKI"
+    "USDC",
+    "WETH"
    ],
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 2.46,
-     "feesUSD": 160,
+     "vsHold": 2.91,
+     "feesUSD": 616,
      "inRangePct": 100,
-     "share": 0.001436509485795805
+     "share": 0.0005351497555559955
     },
     "25": {
-     "vsHold": 2.46,
-     "feesUSD": 160,
+     "vsHold": 2.91,
+     "feesUSD": 616,
      "inRangePct": 100,
-     "share": 0.001436509485795805
+     "share": 0.0005351497555559955
     },
     "50": {
-     "vsHold": 2.46,
-     "feesUSD": 160,
+     "vsHold": 2.91,
+     "feesUSD": 616,
      "inRangePct": 100,
-     "share": 0.001436509485795805
+     "share": 0.0005351497555559955
     }
    },
    "quarters": [
     true,
     true,
     false,
-    true
+    false
    ],
-   "quartersWon": 3,
+   "quartersWon": 2,
    "quartersRated": 4
   },
   {
@@ -1187,7 +968,7 @@
    "version": "v2",
    "pair": "DAI/WETH",
    "feeTier": 0.3,
-   "tvl": 6149679,
+   "tvl": 6112132,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1197,22 +978,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 1.86,
-     "feesUSD": 519,
+     "vsHold": 1.65,
+     "feesUSD": 520,
      "inRangePct": 100,
-     "share": 0.0011534247400629956
+     "share": 0.0011556957578025228
     },
     "25": {
-     "vsHold": 1.86,
-     "feesUSD": 519,
+     "vsHold": 1.65,
+     "feesUSD": 520,
      "inRangePct": 100,
-     "share": 0.0011534247400629956
+     "share": 0.0011556957578025228
     },
     "50": {
-     "vsHold": 1.86,
-     "feesUSD": 519,
+     "vsHold": 1.65,
+     "feesUSD": 520,
      "inRangePct": 100,
-     "share": 0.0011534247400629956
+     "share": 0.0011556957578025228
     }
    },
    "quarters": [
@@ -1231,7 +1012,7 @@
    "version": "v3",
    "pair": "USDt/USDC",
    "feeTier": 0.01,
-   "tvl": 264163,
+   "tvl": 263429,
    "stable": true,
    "oneStable": false,
    "tokens": [
@@ -1244,19 +1025,19 @@
      "vsHold": 2.26,
      "feesUSD": 226,
      "inRangePct": 100,
-     "share": 0.001957655754801085
+     "share": 0.0019626690522174268
     },
     "25": {
      "vsHold": 0.92,
      "feesUSD": 92,
      "inRangePct": 100,
-     "share": 0.0008374507026552595
+     "share": 0.0008394942541479807
     },
     "50": {
      "vsHold": 0.46,
      "feesUSD": 46,
      "inRangePct": 100,
-     "share": 0.00042851420729409385
+     "share": 0.0004295407747892052
     }
    },
    "quarters": [
@@ -1275,7 +1056,7 @@
    "version": "v3",
    "pair": "USDC/USDT",
    "feeTier": 0.01,
-   "tvl": 363316,
+   "tvl": 297542,
    "stable": true,
    "oneStable": false,
    "tokens": [
@@ -1288,19 +1069,19 @@
      "vsHold": 0.7,
      "feesUSD": 70,
      "inRangePct": 100,
-     "share": 0.000579736839973319
+     "share": 0.000580429509104334
     },
     "25": {
      "vsHold": 0.29,
      "feesUSD": 29,
      "inRangePct": 100,
-     "share": 0.0002563202382385741
+     "share": 0.00025660324750804975
     },
     "50": {
      "vsHold": 0.14,
      "feesUSD": 14,
      "inRangePct": 100,
-     "share": 0.00013275177410370992
+     "share": 0.00013289409060865382
     }
    },
    "quarters": [
@@ -1319,7 +1100,7 @@
    "version": "v3",
    "pair": "USDC/USDT",
    "feeTier": 0.01,
-   "tvl": 391257,
+   "tvl": 388991,
    "stable": true,
    "oneStable": false,
    "tokens": [
@@ -1332,19 +1113,19 @@
      "vsHold": 0.14,
      "feesUSD": 14,
      "inRangePct": 100,
-     "share": 0.0003478096312146877
+     "share": 0.0003478557882331395
     },
     "25": {
      "vsHold": 0.06,
      "feesUSD": 6,
      "inRangePct": 100,
-     "share": 0.0001474148249528332
+     "share": 0.0001474331863828421
     },
     "50": {
      "vsHold": 0.03,
      "feesUSD": 3,
      "inRangePct": 100,
-     "share": 0.00007511469087168508
+     "share": 0.00007512382867750092
     }
    },
    "quarters": [
@@ -1363,7 +1144,7 @@
    "version": "v2",
    "pair": "BEAM/WETH",
    "feeTier": 0.3,
-   "tvl": 2538748,
+   "tvl": 2545233,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -1373,22 +1154,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": 0.02,
-     "feesUSD": 787,
+     "vsHold": -1.23,
+     "feesUSD": 788,
      "inRangePct": 100,
-     "share": 0.0031786397929761956
+     "share": 0.003184057818438315
     },
     "25": {
-     "vsHold": 0.02,
-     "feesUSD": 787,
+     "vsHold": -1.23,
+     "feesUSD": 788,
      "inRangePct": 100,
-     "share": 0.0031786397929761956
+     "share": 0.003184057818438315
     },
     "50": {
-     "vsHold": 0.02,
-     "feesUSD": 787,
+     "vsHold": -1.23,
+     "feesUSD": 788,
      "inRangePct": 100,
-     "share": 0.0031786397929761956
+     "share": 0.003184057818438315
     }
    },
    "quarters": [
@@ -1407,7 +1188,7 @@
    "version": "v3",
    "pair": "WAVAX/USDC",
    "feeTier": 0.05,
-   "tvl": 1139156,
+   "tvl": 1123168,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1417,31 +1198,31 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -18.1,
-     "feesUSD": 1063,
+     "vsHold": -18.64,
+     "feesUSD": 1087,
      "inRangePct": 9,
-     "share": 0.02338087502012365
+     "share": 0.022195127811258028
     },
     "25": {
-     "vsHold": -5.28,
-     "feesUSD": 1912,
-     "inRangePct": 41,
-     "share": 0.00900131799010731
+     "vsHold": -5.55,
+     "feesUSD": 1961,
+     "inRangePct": 43,
+     "share": 0.008989448674107855
     },
     "50": {
-     "vsHold": 4.11,
-     "feesUSD": 2082,
-     "inRangePct": 96,
-     "share": 0.004118515994183604
+     "vsHold": 2.79,
+     "feesUSD": 2063,
+     "inRangePct": 95,
+     "share": 0.00412780295632982
     }
    },
    "quarters": [
-    true,
+    false,
     false,
     false,
     false
    ],
-   "quartersWon": 1,
+   "quartersWon": 0,
    "quartersRated": 4
   },
   {
@@ -1451,7 +1232,7 @@
    "version": "v2",
    "pair": "ELON/WETH",
    "feeTier": 0.3,
-   "tvl": 2548438,
+   "tvl": 2523714,
    "stable": false,
    "oneStable": false,
    "tokens": [
@@ -1461,22 +1242,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -6.69,
+     "vsHold": -6.35,
      "feesUSD": 107,
      "inRangePct": 100,
-     "share": 0.0020523914803002464
+     "share": 0.0020595756139956075
     },
     "25": {
-     "vsHold": -6.69,
+     "vsHold": -6.35,
      "feesUSD": 107,
      "inRangePct": 100,
-     "share": 0.0020523914803002464
+     "share": 0.0020595756139956075
     },
     "50": {
-     "vsHold": -6.69,
+     "vsHold": -6.35,
      "feesUSD": 107,
      "inRangePct": 100,
-     "share": 0.0020523914803002464
+     "share": 0.0020595756139956075
     }
    },
    "quarters": [
@@ -1495,7 +1276,7 @@
    "version": "v3",
    "pair": "WETH/USDT",
    "feeTier": 0.05,
-   "tvl": 7997302,
+   "tvl": 8125728,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1505,31 +1286,31 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -22.33,
-     "feesUSD": 609,
-     "inRangePct": 13,
-     "share": 0.0023076780870068887
+     "vsHold": -23.99,
+     "feesUSD": 539,
+     "inRangePct": 11,
+     "share": 0.0021641043882920058
     },
     "25": {
-     "vsHold": -14.09,
-     "feesUSD": 1083,
-     "inRangePct": 45,
-     "share": 0.0010533842681149477
+     "vsHold": -15.84,
+     "feesUSD": 1008,
+     "inRangePct": 43,
+     "share": 0.001050788047152629
     },
     "50": {
-     "vsHold": -4.23,
-     "feesUSD": 1241,
+     "vsHold": -5.24,
+     "feesUSD": 1232,
      "inRangePct": 96,
-     "share": 0.0006164747265637741
+     "share": 0.0006131379294413476
     }
    },
    "quarters": [
     false,
-    true,
+    false,
     false,
     false
    ],
-   "quartersWon": 1,
+   "quartersWon": 0,
    "quartersRated": 4
   },
   {
@@ -1539,7 +1320,7 @@
    "version": "v3",
    "pair": "WBTC/USDC",
    "feeTier": 0.05,
-   "tvl": 435895,
+   "tvl": 404180,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1549,22 +1330,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -21.68,
-     "feesUSD": 612,
-     "inRangePct": 27,
-     "share": 0.018312514628288028
+     "vsHold": -22.46,
+     "feesUSD": 597,
+     "inRangePct": 26,
+     "share": 0.01822152274745836
     },
     "25": {
-     "vsHold": -15.14,
-     "feesUSD": 949,
-     "inRangePct": 68,
-     "share": 0.00914637065493426
+     "vsHold": -16.11,
+     "feesUSD": 922,
+     "inRangePct": 66,
+     "share": 0.009073974319929954
     },
     "50": {
-     "vsHold": -8.01,
-     "feesUSD": 874,
+     "vsHold": -8.76,
+     "feesUSD": 869,
      "inRangePct": 99,
-     "share": 0.005428847359988738
+     "share": 0.005443325866001818
     }
    },
    "quarters": [
@@ -1583,7 +1364,7 @@
    "version": "v3",
    "pair": "WETH/USDT",
    "feeTier": 0.01,
-   "tvl": 1087387,
+   "tvl": 1077512,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1593,66 +1374,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -23.29,
-     "feesUSD": 536,
-     "inRangePct": 13,
-     "share": 0.0053221410836413454
+     "vsHold": -24.96,
+     "feesUSD": 466,
+     "inRangePct": 11,
+     "share": 0.003839998325947945
     },
     "25": {
-     "vsHold": -16.14,
-     "feesUSD": 922,
-     "inRangePct": 45,
-     "share": 0.0038254460473275327
+     "vsHold": -17.76,
+     "feesUSD": 858,
+     "inRangePct": 42,
+     "share": 0.0036561805660950794
     },
     "50": {
-     "vsHold": -4.19,
-     "feesUSD": 1246,
+     "vsHold": -5.19,
+     "feesUSD": 1237,
      "inRangePct": 96,
-     "share": 0.0032416851183891
-    }
-   },
-   "quarters": [
-    false,
-    true,
-    false,
-    false
-   ],
-   "quartersWon": 1,
-   "quartersRated": 4
-  },
-  {
-   "chain": "polygon",
-   "address": "0x4ccd010148379ea531d6c587cfdd60180196f9b1",
-   "dex": "uniswap_v3_polygon_pos",
-   "version": "v3",
-   "pair": "WETH/USDT",
-   "feeTier": 0.3,
-   "tvl": 384953,
-   "stable": false,
-   "oneStable": true,
-   "tokens": [
-    "WETH",
-    "USDT"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": -23.27,
-     "feesUSD": 533,
-     "inRangePct": 13,
-     "share": 0.01640647595215458
-    },
-    "25": {
-     "vsHold": -16.28,
-     "feesUSD": 907,
-     "inRangePct": 45,
-     "share": 0.016831914269291617
-    },
-    "50": {
-     "vsHold": -3,
-     "feesUSD": 1339,
-     "inRangePct": 96,
-     "share": 0.012664697306468803
+     "share": 0.0033796294334671596
     }
    },
    "quarters": [
@@ -1671,7 +1408,7 @@
    "version": "v3",
    "pair": "USDC/cbBTC",
    "feeTier": 0.05,
-   "tvl": 4341630,
+   "tvl": 4372926,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1681,110 +1418,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -21.75,
-     "feesUSD": 462,
+     "vsHold": -22.68,
+     "feesUSD": 442,
      "inRangePct": 24,
-     "share": 0.0015793917315517641
+     "share": 0.0015824911096202706
     },
     "25": {
-     "vsHold": -17.17,
-     "feesUSD": 520,
-     "inRangePct": 54,
-     "share": 0.00062742925072857
+     "vsHold": -18,
+     "feesUSD": 506,
+     "inRangePct": 53,
+     "share": 0.0006280610088653459
     },
     "50": {
-     "vsHold": -10.5,
-     "feesUSD": 596,
-     "inRangePct": 95,
-     "share": 0.0003491704406856515
-    }
-   },
-   "quarters": [
-    false,
-    true,
-    false,
-    false
-   ],
-   "quartersWon": 1,
-   "quartersRated": 4
-  },
-  {
-   "chain": "base",
-   "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
-   "dex": "uniswap-v3-base",
-   "version": "v3",
-   "pair": "WETH/USDC",
-   "feeTier": 0.3,
-   "tvl": 71332203,
-   "stable": false,
-   "oneStable": true,
-   "tokens": [
-    "WETH",
-    "USDC"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": -23.03,
-     "feesUSD": 553,
-     "inRangePct": 13,
-     "share": 0.0002763649335118546
-    },
-    "25": {
-     "vsHold": -17.3,
-     "feesUSD": 828,
-     "inRangePct": 44,
-     "share": 0.00005862560925706932
-    },
-    "50": {
-     "vsHold": -4.18,
-     "feesUSD": 1243,
-     "inRangePct": 96,
-     "share": 0.00002397763168290654
-    }
-   },
-   "quarters": [
-    false,
-    true,
-    false,
-    false
-   ],
-   "quartersWon": 1,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
-   "address": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
-   "dex": "uniswap_v3",
-   "version": "v3",
-   "pair": "USDC/WETH",
-   "feeTier": 0.3,
-   "tvl": 72506681,
-   "stable": false,
-   "oneStable": true,
-   "tokens": [
-    "USDC",
-    "WETH"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": -23.18,
-     "feesUSD": 391,
-     "inRangePct": 11,
-     "share": 0.0007701689732164321
-    },
-    "25": {
-     "vsHold": -17.46,
-     "feesUSD": 533,
-     "inRangePct": 30,
-     "share": 0.00027627403773171306
-    },
-    "50": {
-     "vsHold": -9.53,
-     "feesUSD": 696,
-     "inRangePct": 63,
-     "share": 0.00022359968451459155
+     "vsHold": -11.17,
+     "feesUSD": 591,
+     "inRangePct": 94,
+     "share": 0.0003486195752929635
     }
    },
    "quarters": [
@@ -1803,7 +1452,7 @@
    "version": "v3",
    "pair": "USDC/WETH",
    "feeTier": 0.01,
-   "tvl": 3093340,
+   "tvl": 3074481,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1813,22 +1462,22 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -20.85,
-     "feesUSD": 568,
+     "vsHold": -21.75,
+     "feesUSD": 555,
      "inRangePct": 11,
-     "share": 0.011042246749497983
+     "share": 0.011807838415823963
     },
     "25": {
-     "vsHold": -17.5,
-     "feesUSD": 532,
-     "inRangePct": 30,
-     "share": 0.002742136553183149
+     "vsHold": -18.57,
+     "feesUSD": 506,
+     "inRangePct": 28,
+     "share": 0.002767150153183013
     },
     "50": {
-     "vsHold": -8.66,
-     "feesUSD": 759,
-     "inRangePct": 63,
-     "share": 0.0016261955462857493
+     "vsHold": -9.73,
+     "feesUSD": 731,
+     "inRangePct": 62,
+     "share": 0.00158054510027812
     }
    },
    "quarters": [
@@ -1842,12 +1491,12 @@
   },
   {
    "chain": "base",
-   "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+   "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
    "dex": "uniswap-v3-base",
    "version": "v3",
    "pair": "WETH/USDC",
-   "feeTier": 0.05,
-   "tvl": 4727401,
+   "feeTier": 0.3,
+   "tvl": 71070050,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1857,22 +1506,66 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -23.19,
-     "feesUSD": 542,
-     "inRangePct": 13,
-     "share": 0.0010491572769705916
+     "vsHold": -25.14,
+     "feesUSD": 448,
+     "inRangePct": 11,
+     "share": 0.0003325438630050279
     },
     "25": {
-     "vsHold": -17.82,
+     "vsHold": -18.61,
      "feesUSD": 788,
-     "inRangePct": 45,
-     "share": 0.0006184304569794625
+     "inRangePct": 42,
+     "share": 0.000057815664860145665
     },
     "50": {
-     "vsHold": -5.5,
-     "feesUSD": 1138,
+     "vsHold": -5.18,
+     "feesUSD": 1234,
      "inRangePct": 96,
-     "share": 0.00034285886083439176
+     "share": 0.000023565569508744738
+    }
+   },
+   "quarters": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "quartersWon": 0,
+   "quartersRated": 4
+  },
+  {
+   "chain": "ethereum",
+   "address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+   "dex": "uniswap_v3",
+   "version": "v3",
+   "pair": "WBTC/USDT",
+   "feeTier": 0.05,
+   "tvl": 16808370,
+   "stable": false,
+   "oneStable": true,
+   "tokens": [
+    "WBTC",
+    "USDT"
+   ],
+   "days": 365,
+   "bands": {
+    "10": {
+     "vsHold": -24.49,
+     "feesUSD": 433,
+     "inRangePct": 26,
+     "share": 0.0006085260650123209
+    },
+    "25": {
+     "vsHold": -18.93,
+     "feesUSD": 691,
+     "inRangePct": 66,
+     "share": 0.0003343703069068335
+    },
+    "50": {
+     "vsHold": -11.53,
+     "feesUSD": 633,
+     "inRangePct": 99,
+     "share": 0.0002592960473837815
     }
    },
    "quarters": [
@@ -1891,7 +1584,7 @@
    "version": "v3",
    "pair": "USDC/WETH",
    "feeTier": 0.05,
-   "tvl": 264564,
+   "tvl": 262513,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1901,31 +1594,31 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -22.52,
-     "feesUSD": 442,
+     "vsHold": -23.08,
+     "feesUSD": 456,
      "inRangePct": 11,
-     "share": 0.031081901099548857
+     "share": 0.02939268609294384
     },
     "25": {
-     "vsHold": -17.95,
-     "feesUSD": 498,
-     "inRangePct": 30,
-     "share": 0.015965469728733587
+     "vsHold": -19.01,
+     "feesUSD": 474,
+     "inRangePct": 28,
+     "share": 0.015728735175566434
     },
     "50": {
-     "vsHold": -9.91,
-     "feesUSD": 670,
-     "inRangePct": 63,
-     "share": 0.008946316895209597
+     "vsHold": -10.99,
+     "feesUSD": 642,
+     "inRangePct": 62,
+     "share": 0.008832871585827446
     }
    },
    "quarters": [
     false,
-    true,
+    false,
     false,
     false
    ],
-   "quartersWon": 1,
+   "quartersWon": 0,
    "quartersRated": 4
   },
   {
@@ -1935,7 +1628,7 @@
    "version": "v3",
    "pair": "USDC/WETH",
    "feeTier": 0.05,
-   "tvl": 58349921,
+   "tvl": 57998507,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -1945,85 +1638,41 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -22.95,
-     "feesUSD": 410,
+     "vsHold": -23.61,
+     "feesUSD": 414,
      "inRangePct": 11,
-     "share": 0.0011814970872308186
+     "share": 0.0011714846062272424
     },
     "25": {
-     "vsHold": -18.04,
-     "feesUSD": 491,
-     "inRangePct": 30,
-     "share": 0.000335239017638882
+     "vsHold": -19.09,
+     "feesUSD": 467,
+     "inRangePct": 28,
+     "share": 0.00033376671907064785
     },
     "50": {
-     "vsHold": -11.37,
-     "feesUSD": 566,
-     "inRangePct": 63,
-     "share": 0.00012658457057434367
+     "vsHold": -12.27,
+     "feesUSD": 551,
+     "inRangePct": 62,
+     "share": 0.0001274629946553341
     }
    },
    "quarters": [
     false,
-    true,
+    false,
     false,
     false
    ],
-   "quartersWon": 1,
-   "quartersRated": 4
-  },
-  {
-   "chain": "ethereum",
-   "address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
-   "dex": "uniswap_v3",
-   "version": "v3",
-   "pair": "WBTC/USDT",
-   "feeTier": 0.05,
-   "tvl": 17021717,
-   "stable": false,
-   "oneStable": true,
-   "tokens": [
-    "WBTC",
-    "USDT"
-   ],
-   "days": 365,
-   "bands": {
-    "10": {
-     "vsHold": -23.8,
-     "feesUSD": 452,
-     "inRangePct": 27,
-     "share": 0.0006209416164822462
-    },
-    "25": {
-     "vsHold": -18.21,
-     "feesUSD": 710,
-     "inRangePct": 68,
-     "share": 0.0003403472964128799
-    },
-    "50": {
-     "vsHold": -10.91,
-     "feesUSD": 641,
-     "inRangePct": 100,
-     "share": 0.00026546303372270677
-    }
-   },
-   "quarters": [
-    false,
-    true,
-    false,
-    false
-   ],
-   "quartersWon": 1,
+   "quartersWon": 0,
    "quartersRated": 4
   },
   {
    "chain": "base",
-   "address": "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+   "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
    "dex": "uniswap-v3-base",
    "version": "v3",
    "pair": "WETH/USDC",
-   "feeTier": 0.01,
-   "tvl": 262293,
+   "feeTier": 0.05,
+   "tvl": 4715350,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -2033,31 +1682,119 @@
    "days": 365,
    "bands": {
     "10": {
-     "vsHold": -23.86,
-     "feesUSD": 490,
-     "inRangePct": 13,
-     "share": 0.02540196666541791
+     "vsHold": -24.6,
+     "feesUSD": 498,
+     "inRangePct": 11,
+     "share": 0.0009576317524662459
     },
     "25": {
-     "vsHold": -18.88,
-     "feesUSD": 705,
-     "inRangePct": 45,
-     "share": 0.014620795469630882
+     "vsHold": -19.37,
+     "feesUSD": 737,
+     "inRangePct": 42,
+     "share": 0.0006009436697188439
     },
     "50": {
-     "vsHold": -8.32,
-     "feesUSD": 907,
+     "vsHold": -6.6,
+     "feesUSD": 1129,
      "inRangePct": 96,
-     "share": 0.009796216138626461
+     "share": 0.00034327311467986007
     }
    },
    "quarters": [
     false,
-    true,
+    false,
     false,
     false
    ],
-   "quartersWon": 1,
+   "quartersWon": 0,
+   "quartersRated": 4
+  },
+  {
+   "chain": "base",
+   "address": "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+   "dex": "uniswap-v3-base",
+   "version": "v3",
+   "pair": "WETH/USDC",
+   "feeTier": 0.01,
+   "tvl": 260704,
+   "stable": false,
+   "oneStable": true,
+   "tokens": [
+    "WETH",
+    "USDC"
+   ],
+   "days": 365,
+   "bands": {
+    "10": {
+     "vsHold": -25.33,
+     "feesUSD": 441,
+     "inRangePct": 11,
+     "share": 0.025627871876814156
+    },
+    "25": {
+     "vsHold": -20.35,
+     "feesUSD": 658,
+     "inRangePct": 42,
+     "share": 0.014314668124773689
+    },
+    "50": {
+     "vsHold": -9.4,
+     "feesUSD": 900,
+     "inRangePct": 96,
+     "share": 0.009780002807697202
+    }
+   },
+   "quarters": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "quartersWon": 0,
+   "quartersRated": 4
+  },
+  {
+   "chain": "ethereum",
+   "address": "0x60594a405d53811d3bc4766596efd80fd545a270",
+   "dex": "uniswap_v3",
+   "version": "v3",
+   "pair": "DAI/WETH",
+   "feeTier": 0.05,
+   "tvl": 838176,
+   "stable": false,
+   "oneStable": true,
+   "tokens": [
+    "DAI",
+    "WETH"
+   ],
+   "days": 365,
+   "bands": {
+    "10": {
+     "vsHold": -25.17,
+     "feesUSD": 301,
+     "inRangePct": 11,
+     "share": 0.04783321829119642
+    },
+    "25": {
+     "vsHold": -20.38,
+     "feesUSD": 376,
+     "inRangePct": 28,
+     "share": 0.03445251168623487
+    },
+    "50": {
+     "vsHold": -13.73,
+     "feesUSD": 451,
+     "inRangePct": 62,
+     "share": 0.015057403267901715
+    }
+   },
+   "quarters": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "quartersWon": 0,
    "quartersRated": 4
   },
   {
@@ -2067,7 +1804,7 @@
    "version": "v3",
    "pair": "ADI/USDC",
    "feeTier": 0.05,
-   "tvl": 2745438,
+   "tvl": 2763242,
    "stable": false,
    "oneStable": true,
    "tokens": [
@@ -2077,22 +1814,22 @@
    "days": 364,
    "bands": {
     "10": {
-     "vsHold": -66.86,
-     "feesUSD": 373,
+     "vsHold": -66.96,
+     "feesUSD": 354,
      "inRangePct": 6,
-     "share": 0.04554876644723122
+     "share": 0.04543539576594767
     },
     "25": {
-     "vsHold": -64.62,
-     "feesUSD": 230,
-     "inRangePct": 8,
-     "share": 0.0192883588756464
+     "vsHold": -64.69,
+     "feesUSD": 222,
+     "inRangePct": 7,
+     "share": 0.01925364372467555
     },
     "50": {
-     "vsHold": -60.46,
-     "feesUSD": 133,
-     "inRangePct": 10,
-     "share": 0.009078540872533342
+     "vsHold": -60.52,
+     "feesUSD": 130,
+     "inRangePct": 9,
+     "share": 0.009042575184860818
     }
    },
    "quarters": [
